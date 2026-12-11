@@ -2,8 +2,13 @@ name: PRs reviews reminder (self testing for MS Teams)
 
 on: ["push", "pull_request"]
 
+permissions:
+  contents: read
 jobs:
   pr-reviews-reminder:
+    permissions:
+      contents: read
+      pull-requests: read
     runs-on: ubuntu-latest
     steps:
     - uses: davideviolante/pr-reviews-reminder-action@master
